@@ -1,4 +1,4 @@
 - [websecurity-quiz](https://github.com/RobinLinus/websecurity-quiz)
 - [preact-mobx-starter](https://github.com/awaw00/preact-mobx-starter) + [mobx-preact](https://github.com/mobxjs/mobx-preact) => mobx
-- [https://github.com/continuata/preact-seed](preact-seed) => rxjs
+- [preact-seed](https://github.com/continuata/preact-seed) => rxjs
 - This app was created by [preact-cli](https://github.com/developit/preact-cli)
